@@ -1,0 +1,17 @@
+# Compiled C / C++ binaries and object files
+*.exe
+*.out
+*.o
+*.obj
+*.pdb
+*.ilk
+a.out
+
+# Local test I/O files
+input.txt
+output.txt
+
+# Editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db
